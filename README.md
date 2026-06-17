@@ -1,4 +1,5 @@
 # Reveal.me
+
 reveal you, reveal us!
 
 <p style="text-align: center;">
@@ -85,44 +86,45 @@ Backend:
   ![Backend Test](./readme_images/BackendTest.png)
 
 ## Functionality
+
 - Landing Page
-![Landing page](./readme_images/Landing page.png)
-    - in this page the user can select whether to Sign in or create a new account
+  ![Landing page](readme_images/Landing_page.png)
+  - in this page the user can select whether to Sign in or create a new account
 - Register Page
-![Register age](./readme_images/Register page.png)
-    - user can create a new account here
+  ![Register page](./readme_images/Register_page.png)
+  - user can create a new account here
 - Login Page
-![Login page](./readme_images/LoginPage.png)
+  ![Login page](./readme_images/LoginPage.png)
 - Forgot Password Page
-![Forget password page](./readme_images/Forget Password page.png)
+  ![Forget password page](./readme_images/Forget_Password_page.png)
 - Create Profile Page
-![Create profile](./readme_images/Create Profile.png)
-![Create profile](./readme_images/Create Profile 2.png)
-- Homepage 
-![Homepage](./readme_images/Homepage.png)
-    - In this page the user can swipe potential matches.
-    - The matching algorithm uses the shared interest to match users.
+  ![Create profile](./readme_images/Create_Profile.png)
+  ![Create profile](./readme_images/Create Profile 2.png)
+- Homepage
+  ![Homepage](./readme_images/Homepage.png)
+  - In this page the user can swipe potential matches.
+  - The matching algorithm uses the shared interest to match users.
 - Messages Page
-  ![Message](./readme_images/Message Page.png)
-    - In this page the user can message with all of their matches. After a certain amount of chats from both users, the
-  profile picture of the chat partner will be unblurred
+  ![Message](./readme_images/Message_Page.png)
+  - In this page the user can message with all of their matches. After a certain amount of chats from both users, the
+    profile picture of the chat partner will be unblurred
 - Explore Users Page
-  ![Explore](./readme_images/Explore Users.png)
-    - In this page the user can find other users by hobbies and match with them
+  ![Explore](./readme_images/Explore_Users.png)
+  - In this page the user can find other users by hobbies and match with them
 
 ## REST API ROUTES
 
-For a more detailed documentation see in [](./Backend/reveal.me/openapi/openapi.yaml)
+For a more detailed documentation see in [Documentation](Backend/reveal.me/openapi/openapi.yaml)
 Base URL for API : http://localhost:5000
 
 ## Authors
 
-Aris Ananta Muljono |
+Aris Ananta Muljono
 
-Bryan Hadiyanto | bryan.hadiyanto@stud.h-da.de
+Bryan Hadiyanto
 
-Dwiresti Puspita Rahmi | dwiresti.p.rahmi@stud.h-da.de
+Dwiresti Puspita Rahmi
 
-Enrico Egen Selian | Enrico.E.Selian@stud.h-da.de
+Enrico Egen Selian
 
-[openApi]: https://code.fbi.h-da.de/stdwrahm/reveal.me/-/blob/main/Backend/reveal.me/openApi/openapi.yaml#/
+[openApi](Backend/reveal.me/openApi/openapi.yaml)
