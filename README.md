@@ -127,4 +127,4 @@ Dwiresti Puspita Rahmi
 
 Enrico Egen Selian
 
-[openApi](Backend/reveal.me/openApi/openapi.yaml)
+OpenAPI link: [openApi](Backend/reveal.me/openApi/openapi.yaml)
